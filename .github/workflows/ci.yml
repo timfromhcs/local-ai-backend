@@ -46,7 +46,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Validate web/ (vercel.json, JS syntax, i18n coverage, assets)
@@ -76,7 +76,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Install Playwright
@@ -143,7 +143,7 @@ jobs:
       - name: Skip without token
         if: env.VERCEL_TOKEN == ''
         run: echo "VERCEL_TOKEN is not set - skipping. Add it in Settings > Secrets to enable deploys."
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v7
         if: env.VERCEL_TOKEN != ''
         with:
           node-version: "22"
