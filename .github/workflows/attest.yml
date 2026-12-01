@@ -39,7 +39,7 @@ jobs:
             python3 scripts/sbom.py --out artifacts/sbom.cdx.json
           fi
       - name: Attest build provenance (binaries)
-        uses: actions/attest-build-provenance@v2
+        uses: actions/attest-build-provenance@v4
         with:
           subject-path: |
             artifacts/*.exe
